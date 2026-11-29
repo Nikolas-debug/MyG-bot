@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>myG · Workout</title>
+  <meta name="description" content="Today's workout: animated demos, a zoom on the detail that matters, set logging and a session timer.">
+  <meta name="theme-color" content="#150f23">
+  <link rel="alternate" hreflang="en" href="/en/workout.html">
+  <link rel="alternate" hreflang="es-CO" href="/es/workout.html">
+  <link rel="alternate" hreflang="x-default" href="/en/workout.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/json" id="i18n">{"lang":"en","overlay":null,"t":{"currency":"USD","dow":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"load_error":"The plan didn't load. Reload the page; if it keeps failing, the data files are missing from this deploy.","p_weight":"weight","p_height":"height","p_bmi":"bmi","p_age":"age","p_off":"off","p_goal":"goal","p_days":"days","p_watch":"watch","years":"~{n} years","per_week":"{n} / week","week_n":"Week {n}","current":"Current","n_sets":"{n} sets","rir":"{n} reps in reserve","rest_day":"Rest","today":"Today","never_skip":"Never skip","next_payment":"Next payment","days_left":{"one":"{n} day left","other":"{n} days left"},"per_month":"Per month","spent":"Spent so far","per_planned":"Per planned workout","per_logged":"Per logged workout","log_first":"Log one first","start_session":"Start session","pause":"Pause","resume":"Resume","rest_timer":"Rest {t}","rest_over":"Rest is over. Next set.","water":"Water break: take a few sips.","saved":"Saved: {m} min, {s} sets. Nice work.","sets_progress":"{n}/{t} sets","rest_s":"{n} s rest","log_set_n":"Log set {n} of {t}","all_done":"All sets done","sets_done_aria":"{n} of {t} sets done","pause_anim":"Pause animation","play_anim":"Play animation","zoom":"Zoom:","f_sets":"Sets × reps","f_rest":"Rest","f_none":"None","f_stop":"Stop with","f_easy":"Easy pace","reps_left":"{n} reps left","about_min":"about {n} min","off_today":"Rest day today; this is your next session.","phase":"{label} · {n} s","wu":"WU"}}</script>
+  <script type="module" src="/workout.js"></script>
+</head>
+<body class="app">
+  <a class="skip" href="#stage">Skip to the exercise</a>
+
+  <header class="session-bar">
+    <div class="wrap session-row">
+      <a class="logo" href="./">myG</a>
+      <a class="lang-switch" href="/es/workout.html" hreflang="es-CO" lang="es-CO">Español</a>
+      <p class="clock" id="clock" aria-label="Session time">00:00</p>
+      <p class="rest" id="rest" hidden></p>
+      <div class="session-actions">
+        <button class="btn btn-inv" id="start" type="button">Start session</button>
+        <button class="btn btn-ghost" id="finish" type="button" hidden>Finish</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="workout" aria-labelledby="day-title">
+      <div class="wrap">
+        <div class="workout-head">
+          <div>
+            <h1 class="day-title" id="day-title">Loading your workout</h1>
+            <p class="sub" id="day-sub"></p>
+          </div>
+          <div class="seg" id="weeks" role="group" aria-label="Week"></div>
+        </div>
+        <div class="days-scroll">
+          <div class="seg days" id="days" role="group" aria-label="Training day"></div>
+        </div>
+
+        <div class="session">
+          <article class="stage" id="stage">
+            <div class="fade">
+              <header class="stage-head">
+                <h2 id="ex-name"></h2>
+                <ul class="tags" id="ex-tags"></ul>
+              </header>
+              <div class="figure-wrap">
+                <svg class="figure" id="figure" role="img" aria-labelledby="ex-name"></svg>
+                <div class="lens" aria-hidden="true"><svg id="lens"></svg></div>
+              </div>
+              <p class="focus-cue" id="focus-cue"></p>
+            </div>
+            <div class="stage-bar">
+              <button class="icon-btn" id="play" type="button"></button>
+              <p class="phase" id="phase"></p>
+              <button class="chip-btn" id="slow" type="button" aria-pressed="false">Slow-mo</button>
+              <button class="icon-btn soft" id="prev" type="button" aria-label="Previous exercise">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="icon-btn soft" id="next" type="button" aria-label="Next exercise">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="log-row">
+              <button class="btn btn-dark" id="log" type="button">Log set</button>
+              <ol class="set-dots" id="dots" aria-label="Sets done"></ol>
+            </div>
+            <div class="fade">
+              <dl class="facts" id="facts"></dl>
+              <ul class="cues" id="cues"></ul>
+              <p class="back-note">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M7 3.5h6M6 8h8M7 12.5h6M10 3.5V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span><strong>Back:</strong> <span id="back"></span></span>
+              </p>
+            </div>
+          </article>
+          <ol class="ex-list" id="list" aria-label="Exercises"></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="foot">
+    <div class="squiggle" aria-hidden="true"></div>
+    <div class="wrap foot-row">
+      <a class="brand" href="https://stonemills.dev" rel="noopener">
+        <img src="https://imagedelivery.net/gN1BKhV7I7h5qJ3c9h5KBw/d87e5843-6bf8-4c7e-3ae8-547030a26d00/w=128" width="64" height="48" alt="">
+        <span>© 2026 Stonemills</span>
+      </a>
+      <p>General guidance, not medical advice.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,737 @@
+{
+  "exercises": {
+    "cat-cow": {
+      "name": "Gato-vaca",
+      "muscles": [
+        "Columna",
+        "Core"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Manos debajo de los hombros, rodillas debajo de la cadera",
+        "Mueve la columna vértebra por vértebra",
+        "Bota el aire al redondear la espalda"
+      ],
+      "back": "Solo hasta donde no duela. Puedes hacerlo a diario, incluso los días de descanso.",
+      "focus": {
+        "cue": "Redondea del todo y luego deja caer el pecho"
+      },
+      "anim": {
+        "phases": [
+          "Redondea",
+          "Pecho abajo"
+        ]
+      }
+    },
+    "goblet-squat": {
+      "name": "Sentadilla goblet",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos",
+        "Core"
+      ],
+      "equipment": "Mancuerna o pesa rusa",
+      "cues": [
+        "Sostén el peso pegado al pecho",
+        "Siéntate entre los talones, rodillas en línea con los pies",
+        "Pecho arriba, todo el pie en el piso"
+      ],
+      "back": "El peso adelante te mantiene erguido: la sentadilla que cuida la espalda.",
+      "focus": {
+        "cue": "Las rodillas siguen la dirección de los pies"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Sube"
+        ]
+      }
+    },
+    "db-rdl": {
+      "name": "Peso muerto rumano con mancuernas",
+      "muscles": [
+        "Isquiotibiales",
+        "Glúteos",
+        "Espalda"
+      ],
+      "equipment": "Mancuernas",
+      "cues": [
+        "Rodillas suaves, lleva la cadera hacia atrás",
+        "Las mancuernas bajan rozando los muslos",
+        "Para a mitad de la canilla o cuando la espalda quiera redondearse"
+      ],
+      "back": "La espalda recta es todo el ejercicio. Empieza muy liviano: bien hecho, este reconstruye tu espalda.",
+      "focus": {
+        "cue": "Espalda recta todo el recorrido"
+      },
+      "anim": {
+        "phases": [
+          "Cadera atrás",
+          "Aprieta y sube"
+        ]
+      }
+    },
+    "lying-leg-curl": {
+      "name": "Curl femoral acostado",
+      "muscles": [
+        "Isquiotibiales"
+      ],
+      "equipment": "Máquina de curl femoral",
+      "cues": [
+        "La cadera queda pegada al cojín",
+        "Lleva los talones hacia los glúteos",
+        "Baja en 2 segundos"
+      ],
+      "back": "No arquees la espalda baja para levantar más.",
+      "focus": {
+        "cue": "Cadera pegada al cojín"
+      },
+      "anim": {
+        "phases": [
+          "Flexiona",
+          "Baja despacio"
+        ]
+      }
+    },
+    "glute-bridge": {
+      "name": "Puente de glúteos",
+      "muscles": [
+        "Glúteos",
+        "Isquiotibiales"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Pies apoyados, cerca de los glúteos",
+        "Empuja con los talones y aprieta arriba",
+        "Costillas abajo, sin arquear"
+      ],
+      "back": "Unos glúteos fuertes le quitan carga a la espalda baja.",
+      "focus": {
+        "cue": "Aprieta los glúteos arriba, costillas abajo"
+      },
+      "anim": {
+        "phases": [
+          "Cadera arriba",
+          "Baja despacio"
+        ]
+      }
+    },
+    "dead-bug": {
+      "name": "Dead bug",
+      "muscles": [
+        "Abdominales",
+        "Core profundo"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Pega la espalda baja al piso",
+        "Estira brazo y pierna contrarios despacio",
+        "Bota el aire al estirar"
+      ],
+      "back": "Si la espalda baja se despega del piso, acorta el movimiento.",
+      "focus": {
+        "cue": "La espalda baja sigue pegada al piso"
+      },
+      "anim": {
+        "phases": [
+          "Estira",
+          "Regresa"
+        ]
+      }
+    },
+    "lat-pulldown": {
+      "name": "Jalón al pecho",
+      "muscles": [
+        "Dorsales",
+        "Espalda alta",
+        "Bíceps"
+      ],
+      "equipment": "Polea",
+      "cues": [
+        "Muslos fijos bajo el cojín",
+        "Lleva la barra a la parte alta del pecho",
+        "Jala con los codos, no con las manos"
+      ],
+      "back": "Inclínate hacia atrás solo un poco. Sin balancearte.",
+      "focus": {
+        "cue": "Lleva los codos hacia las costillas"
+      },
+      "anim": {
+        "phases": [
+          "Jala al pecho",
+          "Sube despacio"
+        ]
+      }
+    },
+    "chest-press": {
+      "name": "Press de pecho en máquina",
+      "muscles": [
+        "Pecho",
+        "Hombros",
+        "Tríceps"
+      ],
+      "equipment": "Máquina de press de pecho",
+      "cues": [
+        "Agarres a la altura de la mitad del pecho",
+        "Escápulas atrás contra el espaldar",
+        "Empuja sin trabar los codos de golpe"
+      ],
+      "back": "La espalda va apoyada: la forma más segura de cargar el pecho en la semana 1.",
+      "focus": {
+        "cue": "Los codos no pasan más atrás del torso"
+      },
+      "anim": {
+        "phases": [
+          "Empuja",
+          "Regresa despacio"
+        ]
+      }
+    },
+    "chest-supported-row": {
+      "name": "Remo con mancuernas apoyado en banco",
+      "muscles": [
+        "Espalda alta",
+        "Dorsales",
+        "Deltoides posterior"
+      ],
+      "equipment": "Banco inclinado y mancuernas",
+      "cues": [
+        "El pecho no se despega del banco",
+        "Lleva los codos hacia la cadera",
+        "Aprieta las escápulas y baja despacio"
+      ],
+      "back": "El banco le quita la carga a la espalda baja. Ayuda a la postura.",
+      "focus": {
+        "cue": "El codo pasa más atrás del torso"
+      },
+      "anim": {
+        "phases": [
+          "Rema",
+          "Baja despacio"
+        ]
+      }
+    },
+    "face-pull": {
+      "name": "Face pull",
+      "muscles": [
+        "Deltoides posterior",
+        "Espalda alta"
+      ],
+      "equipment": "Polea con cuerda",
+      "cues": [
+        "Cuerda a la altura de la frente",
+        "Jala hacia los ojos, codos altos",
+        "Haz una pausa y aprieta"
+      ],
+      "back": "El mejor antídoto contra la postura de oficina. Hazlo todos los días de tren superior.",
+      "focus": {
+        "cue": "Las manos terminan al lado de las orejas"
+      },
+      "anim": {
+        "phases": [
+          "Jala a la cara",
+          "Regresa despacio"
+        ]
+      }
+    },
+    "db-curl": {
+      "name": "Curl con mancuernas",
+      "muscles": [
+        "Bíceps"
+      ],
+      "equipment": "Mancuernas",
+      "cues": [
+        "Codos pegados al cuerpo",
+        "Sube sin balancearte",
+        "Baja en 2 segundos"
+      ],
+      "back": "Si tienes que balancearte, el peso es demasiado.",
+      "focus": {
+        "cue": "El codo no se mueve; solo el antebrazo"
+      },
+      "anim": {
+        "phases": [
+          "Sube",
+          "Baja despacio"
+        ]
+      }
+    },
+    "incline-db-press": {
+      "name": "Press inclinado con mancuernas",
+      "muscles": [
+        "Pecho alto",
+        "Hombros",
+        "Tríceps"
+      ],
+      "equipment": "Banco ajustable y mancuernas",
+      "cues": [
+        "Banco a unos 30 grados",
+        "Baja a los lados del pecho",
+        "Empuja hacia arriba y un poco hacia adentro"
+      ],
+      "back": "Pies firmes, glúteos en el banco y solo un arco natural pequeño.",
+      "focus": {
+        "cue": "Las mancuernas terminan sobre los hombros"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Empuja"
+        ]
+      }
+    },
+    "seated-cable-row": {
+      "name": "Remo sentado en polea",
+      "muscles": [
+        "Dorsales",
+        "Espalda media",
+        "Bíceps"
+      ],
+      "equipment": "Polea",
+      "cues": [
+        "Siéntate derecho, rodillas suaves",
+        "Lleva el agarre al ombligo",
+        "Hombros abajo, pecho arriba"
+      ],
+      "back": "El torso casi no se mueve. No te mezas para mover el peso.",
+      "focus": {
+        "cue": "Hombros abajo y atrás al final"
+      },
+      "anim": {
+        "phases": [
+          "Rema",
+          "Estira adelante"
+        ]
+      }
+    },
+    "push-up": {
+      "name": "Flexiones de pecho",
+      "muscles": [
+        "Pecho",
+        "Tríceps",
+        "Core"
+      ],
+      "equipment": "Peso corporal",
+      "cues": [
+        "Manos debajo de los hombros, cuerpo en línea recta",
+        "Baja el pecho cerca del piso",
+        "¿No completas 6 bien hechas? Apoya las manos en un banco"
+      ],
+      "back": "Aprieta los glúteos para que la cadera no se caiga.",
+      "focus": {
+        "cue": "Cadera en línea: ni caída ni levantada"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Empuja"
+        ]
+      }
+    },
+    "lateral-raise": {
+      "name": "Elevaciones laterales",
+      "muscles": [
+        "Deltoides lateral"
+      ],
+      "equipment": "Mancuernas",
+      "cues": [
+        "Codos un poco doblados",
+        "Sube hasta la altura de los hombros, no más",
+        "Guía el movimiento con los codos"
+      ],
+      "back": "Peso liviano, sin balancear el cuerpo.",
+      "focus": {
+        "cue": "Para a la altura de los hombros"
+      },
+      "anim": {
+        "phases": [
+          "Sube",
+          "Baja despacio"
+        ]
+      }
+    },
+    "triceps-pushdown": {
+      "name": "Extensión de tríceps en polea",
+      "muscles": [
+        "Tríceps"
+      ],
+      "equipment": "Polea",
+      "cues": [
+        "Codos pegados a los costados",
+        "Empuja hasta estirar los brazos",
+        "Sube controlando"
+      ],
+      "back": "Párate derecho; no te inclines sobre la polea.",
+      "focus": {
+        "cue": "El codo se queda pegado al costado"
+      },
+      "anim": {
+        "phases": [
+          "Empuja abajo",
+          "Regresa despacio"
+        ]
+      }
+    },
+    "leg-press": {
+      "name": "Prensa de piernas",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "equipment": "Máquina de prensa",
+      "cues": [
+        "Pies al ancho de los hombros, en la mitad de la plataforma",
+        "Baja hasta que las rodillas queden cerca de 90 grados",
+        "Empuja con todo el pie"
+      ],
+      "back": "La espalda baja se queda en el espaldar. Para antes de que la cadera se enrolle.",
+      "focus": {
+        "cue": "La espalda baja nunca se despega"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Empuja"
+        ]
+      }
+    },
+    "split-squat": {
+      "name": "Sentadilla dividida",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "equipment": "Mancuernas",
+      "cues": [
+        "Paso largo, ambos pies mirando al frente",
+        "Baja la rodilla de atrás en línea recta",
+        "El talón de adelante no se levanta"
+      ],
+      "back": "Torso derecho. En la semana 1, agárrate de algo para el equilibrio.",
+      "focus": {
+        "cue": "Rodilla de adelante sobre la mitad del pie"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Sube"
+        ]
+      }
+    },
+    "hip-thrust": {
+      "name": "Hip thrust",
+      "muscles": [
+        "Glúteos",
+        "Isquiotibiales"
+      ],
+      "equipment": "Banco y mancuerna",
+      "cues": [
+        "Escápulas en el borde del banco",
+        "Mentón abajo, costillas abajo",
+        "Termina con los glúteos, no con la espalda"
+      ],
+      "back": "Para cuando rodillas y hombros queden en línea recta. No arquees de más.",
+      "focus": {
+        "cue": "Termina en línea recta de rodillas a hombros"
+      },
+      "anim": {
+        "phases": [
+          "Cadera arriba",
+          "Baja despacio"
+        ]
+      }
+    },
+    "bird-dog": {
+      "name": "Bird dog",
+      "muscles": [
+        "Core profundo",
+        "Glúteos",
+        "Espalda"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Estira el brazo y la pierna contrarios",
+        "Cadera nivelada, como si tuvieras un vaso en la espalda",
+        "Pausa de 2 segundos estirado"
+      ],
+      "back": "Clásico de la rehabilitación de espalda: fortalece el core sin cargar la columna.",
+      "focus": {
+        "cue": "La cadera no se ladea al estirar la pierna"
+      },
+      "anim": {
+        "phases": [
+          "Estira",
+          "Regresa"
+        ]
+      }
+    },
+    "plank": {
+      "name": "Plancha",
+      "muscles": [
+        "Abdominales",
+        "Core"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Codos debajo de los hombros",
+        "Aprieta glúteos y abdomen",
+        "Termina la serie cuando se caiga la cadera"
+      ],
+      "back": "20 a 30 segundos bien hechos valen más que 2 minutos con la cadera caída.",
+      "focus": {
+        "cue": "Cadera a la altura de los hombros"
+      },
+      "anim": {
+        "phases": [
+          "Aprieta y respira",
+          "Mantén la línea"
+        ]
+      }
+    },
+    "leg-extension": {
+      "name": "Extensión de piernas",
+      "muscles": [
+        "Cuádriceps"
+      ],
+      "equipment": "Máquina de extensión",
+      "cues": [
+        "La rodilla alineada con el eje de la máquina",
+        "Sube hasta estirar la pierna",
+        "Baja en 2 segundos"
+      ],
+      "back": "Espalda contra el espaldar, manos en los agarres. Sin levantar la cadera.",
+      "focus": {
+        "cue": "Pausa de 1 s con la rodilla estirada"
+      },
+      "anim": {
+        "phases": [
+          "Estira",
+          "Baja despacio"
+        ]
+      }
+    },
+    "sumo-squat": {
+      "name": "Sentadilla sumo",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos",
+        "Aductores"
+      ],
+      "equipment": "Mancuerna o pesa rusa",
+      "cues": [
+        "Piernas abiertas, puntas hacia afuera",
+        "El peso cuelga entre las piernas",
+        "Siéntate con el pecho arriba"
+      ],
+      "back": "Torso erguido: casi nada de carga en la espalda baja.",
+      "focus": {
+        "cue": "Las rodillas empujan hacia afuera, sobre los pies"
+      },
+      "anim": {
+        "phases": [
+          "Baja",
+          "Sube"
+        ]
+      }
+    },
+    "reverse-lunge": {
+      "name": "Zancada hacia atrás",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "equipment": "Mancuernas",
+      "cues": [
+        "Da el paso hacia atrás, no hacia un lado",
+        "Baja la rodilla de atrás hacia el piso",
+        "Empuja con el talón de adelante para subir"
+      ],
+      "back": "Más amable con las rodillas y la espalda que la zancada hacia adelante.",
+      "focus": {
+        "cue": "La canilla de adelante queda casi vertical"
+      },
+      "anim": {
+        "phases": [
+          "Paso atrás",
+          "Sube"
+        ]
+      }
+    }
+  },
+  "program": {
+    "weeks": [
+      {
+        "note": "Aprende cada movimiento. Los pesos deben sentirse casi demasiado fáciles."
+      },
+      {
+        "note": "Suma la tercera serie. Mismos pesos."
+      },
+      {
+        "note": "Sube el peso donde todas las series llegaron al tope del rango."
+      },
+      {
+        "note": "Acércate un poco más al fallo. Luego planea el siguiente bloque."
+      }
+    ],
+    "days": {
+      "upper-a": {
+        "dow": "Lun",
+        "name": "Superior A",
+        "focus": "Espalda, pecho, hombros, brazos",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {},
+          {},
+          {},
+          {}
+        ]
+      },
+      "lower-a": {
+        "dow": "Mar",
+        "name": "Inferior A",
+        "focus": "Piernas, glúteos, core",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {},
+          {},
+          {
+            "reps": "6 / lado"
+          }
+        ]
+      },
+      "upper-b": {
+        "dow": "Mié",
+        "name": "Superior B",
+        "focus": "Pecho, espalda, hombros, brazos",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {},
+          {},
+          {},
+          {}
+        ]
+      },
+      "lower-b": {
+        "dow": "Jue",
+        "name": "Inferior B",
+        "focus": "Glúteos, isquiotibiales, core",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {
+            "reps": "8 / pierna"
+          },
+          {
+            "reps": "6 / lado"
+          },
+          {}
+        ]
+      },
+      "posture": {
+        "dow": "Vie",
+        "name": "Postura",
+        "focus": "Espalda alta, core, movilidad. Día suave",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {},
+          {},
+          {
+            "reps": "6 / lado"
+          },
+          {
+            "reps": "6 / lado"
+          }
+        ]
+      },
+      "leg-day": {
+        "dow": "Sáb",
+        "name": "Día de pierna",
+        "focus": "Cuádriceps, glúteos, isquiotibiales. Nunca te lo saltes",
+        "warmup": [
+          {
+            "note": "después de 5 min de bici suave",
+            "reps": "8 lentas"
+          }
+        ],
+        "items": [
+          {},
+          {},
+          {
+            "reps": "8 / pierna"
+          },
+          {},
+          {}
+        ]
+      }
+    },
+    "rules": [
+      {
+        "title": "Proteína",
+        "text": "100–135 g al día (1,6–2,2 g por kg). Repártela en 3 o 4 comidas."
+      },
+      {
+        "title": "Calorías",
+        "text": "Unas 2.950 al día: mantenimiento (~2.700, estimado para 25 años y 6 días de entreno) más un pequeño superávit. Busca subir ~0,25 kg por semana."
+      },
+      {
+        "title": "Seis días",
+        "text": "Es bastante después de cuatro años parado. Si el dolor muscular dura más de 3 días, cambia el viernes por una caminata."
+      },
+      {
+        "title": "Tu espalda",
+        "text": "El dolor de oficina mejora con remos, face pulls y trabajo de core. Activa el abdomen en cada repetición; deja cualquier ejercicio que duela más de 3/10."
+      },
+      {
+        "title": "En el escritorio",
+        "text": "Párate cada 45 minutos: 10 giros de hombros y 5 gato-vaca. Pantalla a la altura de los ojos."
+      },
+      {
+        "title": "Sueño",
+        "text": "7–9 horas. El músculo crece mientras descansas, no mientras entrenas."
+      },
+      {
+        "title": "Progreso",
+        "text": "Cuando llegues al tope del rango en todas las series, sube el peso lo mínimo posible."
+      },
+      {
+        "title": "Si fallas un día",
+        "text": "Haz la siguiente sesión en orden. No dobles."
+      }
+    ]
+  },
+  "profile": {
+    "goal": "ganar músculo, mejorar la postura, aliviar la espalda",
+    "watch": [
+      "dolor de espalda por trabajo de oficina (sin lesión)"
+    ]
+  }
+}

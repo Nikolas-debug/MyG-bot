@@ -1,0 +1,320 @@
+{
+  "id": "comeback-6day",
+  "name": "4-week comeback, 6 days",
+  "goal": "build muscle",
+  "weeks": [
+    {
+      "sets": 2,
+      "rir": 4,
+      "note": "Learn every move. The weights should feel almost too easy."
+    },
+    {
+      "sets": 3,
+      "rir": 4,
+      "note": "Add the third set. Keep the same weights."
+    },
+    {
+      "sets": 3,
+      "rir": 3,
+      "note": "Add weight wherever every set hit the top of the range."
+    },
+    {
+      "sets": 3,
+      "rir": 2,
+      "note": "Push a little closer to failure. Then plan the next block."
+    }
+  ],
+  "schedule": [
+    "upper-a",
+    "lower-a",
+    "upper-b",
+    "lower-b",
+    "posture",
+    "leg-day",
+    "rest"
+  ],
+  "days": [
+    {
+      "id": "upper-a",
+      "dow": "Mon",
+      "name": "Upper A",
+      "focus": "Back, chest, shoulders, arms",
+      "minutes": 50,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "lat-pulldown",
+          "reps": "8–12",
+          "rest": 90
+        },
+        {
+          "ex": "chest-press",
+          "reps": "8–12",
+          "rest": 90
+        },
+        {
+          "ex": "chest-supported-row",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "face-pull",
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "db-curl",
+          "reps": "10–12",
+          "rest": 60
+        }
+      ]
+    },
+    {
+      "id": "lower-a",
+      "dow": "Tue",
+      "name": "Lower A",
+      "focus": "Legs, glutes, core",
+      "minutes": 50,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "goblet-squat",
+          "reps": "8–12",
+          "rest": 90
+        },
+        {
+          "ex": "db-rdl",
+          "reps": "8–10",
+          "rest": 90
+        },
+        {
+          "ex": "glute-bridge",
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "dead-bug",
+          "reps": "6 / side",
+          "rest": 45
+        }
+      ]
+    },
+    {
+      "id": "upper-b",
+      "dow": "Wed",
+      "name": "Upper B",
+      "focus": "Chest, back, shoulders, arms",
+      "minutes": 50,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "incline-db-press",
+          "reps": "8–12",
+          "rest": 90
+        },
+        {
+          "ex": "seated-cable-row",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "push-up",
+          "reps": "6–12",
+          "rest": 60
+        },
+        {
+          "ex": "lateral-raise",
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "triceps-pushdown",
+          "reps": "10–12",
+          "rest": 60
+        }
+      ]
+    },
+    {
+      "id": "lower-b",
+      "dow": "Thu",
+      "name": "Lower B",
+      "focus": "Glutes, hamstrings, core",
+      "minutes": 45,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "hip-thrust",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "split-squat",
+          "reps": "8 / leg",
+          "rest": 90
+        },
+        {
+          "ex": "bird-dog",
+          "reps": "6 / side",
+          "rest": 45
+        },
+        {
+          "ex": "plank",
+          "reps": "20–30 s",
+          "rest": 45
+        }
+      ]
+    },
+    {
+      "id": "posture",
+      "dow": "Fri",
+      "name": "Posture",
+      "focus": "Upper back, core, mobility. Light day",
+      "minutes": 35,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "face-pull",
+          "sets": 2,
+          "reps": "15",
+          "rest": 45
+        },
+        {
+          "ex": "chest-supported-row",
+          "sets": 2,
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "glute-bridge",
+          "sets": 2,
+          "reps": "15",
+          "rest": 45
+        },
+        {
+          "ex": "bird-dog",
+          "sets": 2,
+          "reps": "6 / side",
+          "rest": 45
+        },
+        {
+          "ex": "dead-bug",
+          "sets": 2,
+          "reps": "6 / side",
+          "rest": 45
+        }
+      ]
+    },
+    {
+      "id": "leg-day",
+      "dow": "Sat",
+      "name": "Leg day",
+      "meme": true,
+      "focus": "Quads, glutes, hamstrings. Never skip it",
+      "minutes": 55,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "leg-press",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "sumo-squat",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "reverse-lunge",
+          "reps": "8 / leg",
+          "rest": 90
+        },
+        {
+          "ex": "leg-extension",
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "lying-leg-curl",
+          "reps": "10–12",
+          "rest": 60
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "title": "Protein",
+      "text": "100–135 g a day (1.6–2.2 g per kg). Spread over 3–4 meals."
+    },
+    {
+      "title": "Calories",
+      "text": "About 2,950 a day: maintenance (~2,700, estimated for age 25 at 6 days a week) plus a small surplus. Aim to gain ~0.25 kg a week."
+    },
+    {
+      "title": "Six days",
+      "text": "A lot after four years off. If soreness lasts past 3 days, turn Friday into a walk."
+    },
+    {
+      "title": "Your back",
+      "text": "Desk-job pain eases with rows, face pulls and core work. Brace every rep; drop anything above 3/10 pain."
+    },
+    {
+      "title": "At your desk",
+      "text": "Stand up every 45 minutes: 10 shoulder rolls, 5 cat-cows. Screen at eye level."
+    },
+    {
+      "title": "Sleep",
+      "text": "7–9 hours. Muscle grows while you recover, not while you train."
+    },
+    {
+      "title": "Progress",
+      "text": "Hit the top of the rep range on every set, then add the smallest weight step."
+    },
+    {
+      "title": "Missed a day",
+      "text": "Do the next session in order. Don't double up."
+    }
+  ]
+}

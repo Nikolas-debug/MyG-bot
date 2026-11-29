@@ -1,0 +1,4 @@
+# Cloudflare Pages: run `node build.mjs` first, then `npx wrangler pages deploy`.
+name = "myg"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"

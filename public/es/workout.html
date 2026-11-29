@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>myG · Entreno</title>
+  <meta name="description" content="El entreno de hoy: ejercicios animados, zoom en el detalle clave, registro de series y cronómetro de sesión.">
+  <meta name="theme-color" content="#150f23">
+  <link rel="alternate" hreflang="en" href="/en/workout.html">
+  <link rel="alternate" hreflang="es-CO" href="/es/workout.html">
+  <link rel="alternate" hreflang="x-default" href="/en/workout.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/json" id="i18n">{"lang":"es-CO","overlay":"es-CO.json","t":{"currency":"COP","dow":["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"],"load_error":"El plan no cargó. Recarga la página; si sigue fallando, faltan los archivos de datos en este despliegue.","p_weight":"peso","p_height":"estatura","p_bmi":"imc","p_age":"edad","p_off":"pausa","p_goal":"meta","p_days":"días","p_watch":"ojo","years":"~{n} años","per_week":"{n} / semana","week_n":"Semana {n}","current":"Actual","n_sets":"{n} series","rir":"{n} repeticiones en reserva","rest_day":"Descanso","today":"Hoy","never_skip":"Nunca te lo saltes","next_payment":"Próximo pago","days_left":{"one":"Falta {n} día","other":"Faltan {n} días"},"per_month":"Por mes","spent":"Gastado hasta hoy","per_planned":"Por entreno planeado","per_logged":"Por entreno registrado","log_first":"Registra uno primero","start_session":"Empezar entreno","pause":"Pausar","resume":"Reanudar","rest_timer":"Descanso {t}","rest_over":"Se acabó el descanso. Siguiente serie.","water":"Hora de hidratarte: toma unos sorbos de agua.","saved":"Guardado: {m} min, {s} series. ¡Bien hecho!","sets_progress":"{n}/{t} series","rest_s":"{n} s de descanso","log_set_n":"Registrar serie {n} de {t}","all_done":"Series completas","sets_done_aria":"{n} de {t} series hechas","pause_anim":"Pausar animación","play_anim":"Reproducir animación","zoom":"Zoom:","f_sets":"Series × reps","f_rest":"Descanso","f_none":"Ninguno","f_stop":"Para con","f_easy":"Ritmo suave","reps_left":"{n} reps de reserva","about_min":"unos {n} min","off_today":"Hoy es día de descanso; esta es tu próxima sesión.","phase":"{label} · {n} s","wu":"CAL"}}</script>
+  <script type="module" src="/workout.js"></script>
+</head>
+<body class="app">
+  <a class="skip" href="#stage">Ir al ejercicio</a>
+
+  <header class="session-bar">
+    <div class="wrap session-row">
+      <a class="logo" href="./">myG</a>
+      <a class="lang-switch" href="/en/workout.html" hreflang="en" lang="en">English</a>
+      <p class="clock" id="clock" aria-label="Tiempo de sesión">00:00</p>
+      <p class="rest" id="rest" hidden></p>
+      <div class="session-actions">
+        <button class="btn btn-inv" id="start" type="button">Empezar entreno</button>
+        <button class="btn btn-ghost" id="finish" type="button" hidden>Terminar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="workout" aria-labelledby="day-title">
+      <div class="wrap">
+        <div class="workout-head">
+          <div>
+            <h1 class="day-title" id="day-title">Cargando tu entreno</h1>
+            <p class="sub" id="day-sub"></p>
+          </div>
+          <div class="seg" id="weeks" role="group" aria-label="Semana"></div>
+        </div>
+        <div class="days-scroll">
+          <div class="seg days" id="days" role="group" aria-label="Día de entreno"></div>
+        </div>
+
+        <div class="session">
+          <article class="stage" id="stage">
+            <div class="fade">
+              <header class="stage-head">
+                <h2 id="ex-name"></h2>
+                <ul class="tags" id="ex-tags"></ul>
+              </header>
+              <div class="figure-wrap">
+                <svg class="figure" id="figure" role="img" aria-labelledby="ex-name"></svg>
+                <div class="lens" aria-hidden="true"><svg id="lens"></svg></div>
+              </div>
+              <p class="focus-cue" id="focus-cue"></p>
+            </div>
+            <div class="stage-bar">
+              <button class="icon-btn" id="play" type="button"></button>
+              <p class="phase" id="phase"></p>
+              <button class="chip-btn" id="slow" type="button" aria-pressed="false">Cámara lenta</button>
+              <button class="icon-btn soft" id="prev" type="button" aria-label="Ejercicio anterior">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="icon-btn soft" id="next" type="button" aria-label="Siguiente ejercicio">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="log-row">
+              <button class="btn btn-dark" id="log" type="button">Registrar serie</button>
+              <ol class="set-dots" id="dots" aria-label="Series hechas"></ol>
+            </div>
+            <div class="fade">
+              <dl class="facts" id="facts"></dl>
+              <ul class="cues" id="cues"></ul>
+              <p class="back-note">
+                <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M7 3.5h6M6 8h8M7 12.5h6M10 3.5V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span><strong>Espalda:</strong> <span id="back"></span></span>
+              </p>
+            </div>
+          </article>
+          <ol class="ex-list" id="list" aria-label="Ejercicios"></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="foot">
+    <div class="squiggle" aria-hidden="true"></div>
+    <div class="wrap foot-row">
+      <a class="brand" href="https://stonemills.dev" rel="noopener">
+        <img src="https://imagedelivery.net/gN1BKhV7I7h5qJ3c9h5KBw/d87e5843-6bf8-4c7e-3ae8-547030a26d00/w=128" width="64" height="48" alt="">
+        <span>© 2026 Stonemills</span>
+      </a>
+      <p>Orientación general, no es consejo médico.</p>
+    </div>
+  </footer>
+</body>
+</html>

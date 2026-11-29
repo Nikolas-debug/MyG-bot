@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>myG · Tu plan para volver al gimnasio</title>
+  <meta name="description" content="Un plan de 4 semanas, 6 días a la semana, con ejercicios animados. Cuida tu espalda, gana músculo y corrige la postura de oficina.">
+  <meta name="theme-color" content="#1f1633">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="alternate" hreflang="es-CO" href="/es/">
+  <link rel="alternate" hreflang="x-default" href="/en/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/json" id="i18n">{"lang":"es-CO","overlay":"es-CO.json","t":{"currency":"COP","dow":["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"],"load_error":"El plan no cargó. Recarga la página; si sigue fallando, faltan los archivos de datos en este despliegue.","p_weight":"peso","p_height":"estatura","p_bmi":"imc","p_age":"edad","p_off":"pausa","p_goal":"meta","p_days":"días","p_watch":"ojo","years":"~{n} años","per_week":"{n} / semana","week_n":"Semana {n}","current":"Actual","n_sets":"{n} series","rir":"{n} repeticiones en reserva","rest_day":"Descanso","today":"Hoy","never_skip":"Nunca te lo saltes","next_payment":"Próximo pago","days_left":{"one":"Falta {n} día","other":"Faltan {n} días"},"per_month":"Por mes","spent":"Gastado hasta hoy","per_planned":"Por entreno planeado","per_logged":"Por entreno registrado","log_first":"Registra uno primero","start_session":"Empezar entreno","pause":"Pausar","resume":"Reanudar","rest_timer":"Descanso {t}","rest_over":"Se acabó el descanso. Siguiente serie.","water":"Hora de hidratarte: toma unos sorbos de agua.","saved":"Guardado: {m} min, {s} series. ¡Bien hecho!","sets_progress":"{n}/{t} series","rest_s":"{n} s de descanso","log_set_n":"Registrar serie {n} de {t}","all_done":"Series completas","sets_done_aria":"{n} de {t} series hechas","pause_anim":"Pausar animación","play_anim":"Reproducir animación","zoom":"Zoom:","f_sets":"Series × reps","f_rest":"Descanso","f_none":"Ninguno","f_stop":"Para con","f_easy":"Ritmo suave","reps_left":"{n} reps de reserva","about_min":"unos {n} min","off_today":"Hoy es día de descanso; esta es tu próxima sesión.","phase":"{label} · {n} s","wu":"CAL"}}</script>
+  <script type="module" src="/home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#plan">Ir al plan</a>
+
+  <header class="nav wrap">
+    <a class="logo" href="./">myG</a>
+    <span class="badge">Beta</span>
+    <a class="lang-switch" href="/en/" hreflang="en" lang="en">English</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Tu <mark>regreso</mark> al gimnasio, seis días a&nbsp;la&nbsp;semana.</h1>
+          <p class="lead">Cuatro años sin entrenar, cuatro semanas para volver. Ejercicios que cuidan una espalda de oficina, pesos livianos al principio y un poco más cada semana.</p>
+          <div class="actions">
+            <a class="btn btn-inv" href="workout.html">Empezar el entreno de hoy</a>
+            <a class="btn btn-ghost" href="#plan">Ver el plan</a>
+          </div>
+        </div>
+        <div class="profile">
+          <p class="file">profile.json</p>
+          <dl id="profile"></dl>
+        </div>
+      </div>
+      <div class="sticker" aria-hidden="true"><svg></svg></div>
+    </section>
+
+    <section class="plan" id="plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <h2 id="plan-title">Cuatro semanas para volver</h2>
+        <p class="plan-lead">Empieza más liviano de lo que crees necesario. Cada semana suma una serie o quita una repetición de reserva, nunca las dos. Elige la semana en la que vas.</p>
+        <ol class="tiers" id="tiers"></ol>
+        <div class="plan-grid">
+          <div>
+            <h3>Tu semana</h3>
+            <ol class="week" id="schedule"></ol>
+          </div>
+          <div>
+            <h3>Reglas para no abandonar</h3>
+            <dl class="rules" id="rules"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="money" id="membership" aria-labelledby="mem-title">
+      <div class="wrap money-grid">
+        <div>
+          <h2 id="mem-title">Mensualidad</h2>
+          <p class="plan-lead">Cuánto cuesta el gimnasio, cuándo se renueva y cuánto te sale cada entreno. Se guarda solo en este dispositivo.</p>
+        </div>
+        <div class="mem-card">
+          <form id="mem-form" class="mem-form">
+            <label>Precio
+              <input name="price" type="number" inputmode="decimal" min="0" step="any" required>
+            </label>
+            <label>Moneda
+              <select name="currency"><option>COP</option><option>USD</option><option>EUR</option><option>MXN</option></select>
+            </label>
+            <label>Cobro
+              <select name="period"><option value="1">Mensual</option><option value="3">Cada 3 meses</option><option value="6">Cada 6 meses</option><option value="12">Anual</option></select>
+            </label>
+            <label>Primer pago
+              <input name="start" type="date" required>
+            </label>
+            <button class="btn btn-dark" type="submit">Guardar mensualidad</button>
+          </form>
+          <div id="mem-view" hidden>
+            <dl class="mem-stats" id="mem-stats"></dl>
+            <button class="btn btn-soft" id="mem-edit" type="button">Editar mensualidad</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="squiggle" aria-hidden="true"></div>
+    <div class="wrap foot-row">
+      <a class="brand" href="https://stonemills.dev" rel="noopener">
+        <img src="https://imagedelivery.net/gN1BKhV7I7h5qJ3c9h5KBw/d87e5843-6bf8-4c7e-3ae8-547030a26d00/w=128" width="64" height="48" alt="">
+        <span>© 2026 Stonemills</span>
+      </a>
+      <p>Orientación general, no es consejo médico.</p>
+    </div>
+  </footer>
+</body>
+</html>

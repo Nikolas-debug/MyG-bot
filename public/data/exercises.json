@@ -1,0 +1,347 @@
+{
+  "cat-cow": {
+    "name": "Cat-cow",
+    "type": "mobility",
+    "muscles": ["Spine", "Core"],
+    "equipment": "Floor",
+    "cues": ["Hands under shoulders, knees under hips", "Move one part of the spine at a time", "Breathe out as you round up"],
+    "back": "Pain-free range only. Fine to do daily, rest days included.",
+    "focus": { "at": "spine", "cue": "Round fully, then let the chest sink" },
+    "anim": {
+      "view": "side", "tempo": [2, 2], "phases": ["Round up", "Chest through"],
+      "a": { "hip": [90, 138], "torso": 70.5, "spine": -5, "head": -20, "hands": [[127, 169], [131, 169]], "feet": [[56, 170], [60, 170]] },
+      "b": { "hip": [90, 138], "torso": 70.5, "spine": 6, "head": 35, "hands": [[127, 169], [131, 169]], "feet": [[56, 170], [60, 170]] }
+    }
+  },
+  "goblet-squat": {
+    "name": "Goblet squat",
+    "type": "compound",
+    "muscles": ["Quads", "Glutes", "Core"],
+    "equipment": "Dumbbell or kettlebell",
+    "cues": ["Hold the weight against your chest", "Sit between your heels, knees over toes", "Chest tall, whole foot on the floor"],
+    "back": "The weight in front keeps your torso upright: the back-friendly squat.",
+    "focus": { "at": "knee", "cue": "Knees track over your toes" },
+    "anim": {
+      "view": "side", "hold": "kb", "tempo": [2, 1], "phases": ["Sit down", "Stand up"],
+      "a": { "hip": [120, 107], "torso": 4, "hands": [[138, 80], [140, 80]], "feet": [[118, 170], [122, 170]] },
+      "b": { "hip": [100, 140], "torso": 28, "hands": [[134, 116], [136, 116]], "feet": [[118, 170], [122, 170]] }
+    }
+  },
+  "db-rdl": {
+    "name": "Dumbbell Romanian deadlift",
+    "type": "compound",
+    "muscles": ["Hamstrings", "Glutes", "Back"],
+    "equipment": "Dumbbells",
+    "cues": ["Soft knees, push your hips straight back", "Dumbbells slide down your thighs", "Stop at mid-shin or when your back wants to round"],
+    "back": "A flat back is the whole exercise. Start very light: done right, this one rebuilds your back.",
+    "focus": { "at": "spine", "cue": "Back stays flat the whole way down" },
+    "anim": {
+      "view": "side", "hold": "db", "tempo": [2, 1.2], "phases": ["Hips back", "Squeeze up"],
+      "a": { "hip": [120, 107], "torso": 0, "hands": [[120, 111], [122, 111]], "feet": [[118, 170], [122, 170]] },
+      "b": { "hip": [100, 112], "torso": 70, "hands": [[138, 143], [140, 143]], "feet": [[118, 170], [122, 170]] }
+    }
+  },
+  "lying-leg-curl": {
+    "name": "Lying leg curl",
+    "type": "isolation",
+    "muscles": ["Hamstrings"],
+    "equipment": "Leg curl machine",
+    "cues": ["Hips stay pressed into the pad", "Curl your heels toward your glutes", "Lower for 2 seconds"],
+    "back": "Don't arch your lower back to lift more.",
+    "focus": { "at": "hip", "cue": "Hips stay glued to the pad" },
+    "anim": {
+      "view": "side", "arc": true, "tempo": [1, 2], "phases": ["Curl", "Lower slowly"],
+      "gear": ["M40 133H172M60 133V170M152 133V170"],
+      "a": { "hip": [100, 127], "torso": 90, "head": 12, "hands": [[160, 147], [162, 147]], "feet": [[36, 126], [36, 126]] },
+      "b": { "hip": [100, 127], "torso": 90, "head": 12, "hands": [[160, 147], [162, 147]], "feet": [[70, 95], [72, 95]] }
+    }
+  },
+  "glute-bridge": {
+    "name": "Glute bridge",
+    "type": "isolation",
+    "muscles": ["Glutes", "Hamstrings"],
+    "equipment": "Floor",
+    "cues": ["Feet flat, close to your glutes", "Drive through your heels, squeeze at the top", "Ribs down, no arching"],
+    "back": "Strong glutes take load off your lower back.",
+    "focus": { "at": "hip", "cue": "Squeeze the glutes at the top, ribs down" },
+    "anim": {
+      "view": "side", "bend": [1, 1, 1, 1], "tempo": [1, 2], "phases": ["Hips up", "Lower slowly"],
+      "a": { "hip": [100, 163], "torso": 90, "hands": [[96, 167], [98, 167]], "feet": [[62, 169], [64, 169]] },
+      "b": { "hip": [100, 138], "torso": 124.8, "head": -35, "hands": [[98, 167], [100, 167]], "feet": [[62, 169], [64, 169]] }
+    }
+  },
+  "dead-bug": {
+    "name": "Dead bug",
+    "type": "core",
+    "muscles": ["Abs", "Deep core"],
+    "equipment": "Floor",
+    "cues": ["Press your lower back into the floor", "Extend the opposite arm and leg slowly", "Breathe out as you reach"],
+    "back": "If your lower back lifts off the floor, shorten the reach.",
+    "focus": { "at": "spine", "cue": "Lower back stays pressed into the floor" },
+    "anim": {
+      "view": "side", "arc": true, "bend": [1, 1, 1, 1], "tempo": [2, 1.5], "phases": ["Reach long", "Return"],
+      "a": { "hip": [96, 163], "torso": 90, "hands": [[138, 118], [140, 118]], "feet": [[64, 131], [66, 131]] },
+      "b": { "hip": [96, 163], "torso": 90, "hands": [[138, 118], [183, 158]], "feet": [[34, 152], [66, 131]] }
+    }
+  },
+  "lat-pulldown": {
+    "name": "Lat pulldown",
+    "type": "compound",
+    "muscles": ["Lats", "Upper back", "Biceps"],
+    "equipment": "Cable machine",
+    "cues": ["Thighs locked under the pad", "Pull the bar to your upper chest", "Lead with your elbows, not your hands"],
+    "back": "Lean back only slightly. No swinging.",
+    "focus": { "at": "elbow", "cue": "Drive the elbows down toward your ribs" },
+    "anim": {
+      "view": "side", "cable": [112, 8], "hold": "grip", "tempo": [1, 2], "phases": ["Pull to chest", "Arms up slowly"],
+      "gear": ["M88 143H128M108 143V170M128 131H154"],
+      "a": { "hip": [110, 138], "torso": -10, "hands": [[120, 54], [122, 54]], "feet": [[140, 170], [144, 170]] },
+      "b": { "hip": [110, 138], "torso": -16, "hands": [[114, 90], [116, 90]], "feet": [[140, 170], [144, 170]] }
+    }
+  },
+  "chest-press": {
+    "name": "Machine chest press",
+    "type": "compound",
+    "muscles": ["Chest", "Shoulders", "Triceps"],
+    "equipment": "Chest press machine",
+    "cues": ["Handles at mid-chest height", "Shoulder blades back against the pad", "Press out, don't slam the elbows locked"],
+    "back": "Your back is fully supported: the safest way to load the chest in week 1.",
+    "focus": { "at": "elbow", "cue": "Elbows travel back no further than your torso" },
+    "anim": {
+      "view": "side", "hold": "grip", "tempo": [1, 2], "phases": ["Press", "Return slowly"],
+      "gear": ["M84 143H126M106 143V170M95 141L86 82"],
+      "a": { "hip": [110, 138], "torso": -8, "hands": [[107, 105], [109, 105]], "feet": [[140, 170], [144, 170]] },
+      "b": { "hip": [110, 138], "torso": -8, "hands": [[147, 102], [149, 102]], "feet": [[140, 170], [144, 170]] }
+    }
+  },
+  "chest-supported-row": {
+    "name": "Chest-supported dumbbell row",
+    "type": "compound",
+    "muscles": ["Upper back", "Lats", "Rear delts"],
+    "equipment": "Incline bench + dumbbells",
+    "cues": ["Chest stays on the pad", "Pull your elbows back toward your hips", "Squeeze your shoulder blades, then lower slowly"],
+    "back": "The pad takes the load off your lower back. Good for posture.",
+    "focus": { "at": "elbow", "cue": "Elbow goes back past your torso" },
+    "anim": {
+      "view": "side", "arc": true, "hold": "db", "tempo": [1, 2], "phases": ["Row", "Lower slowly"],
+      "gear": ["M106 138L138 111M122 125V170"],
+      "a": { "hip": [110, 128], "torso": 50, "hands": [[142, 147], [144, 147]], "feet": [[92, 170], [96, 170]] },
+      "b": { "hip": [110, 128], "torso": 50, "hands": [[128, 124], [130, 124]], "feet": [[92, 170], [96, 170]] }
+    }
+  },
+  "face-pull": {
+    "name": "Face pull",
+    "type": "isolation",
+    "muscles": ["Rear delts", "Upper back"],
+    "equipment": "Cable + rope",
+    "cues": ["Rope at forehead height", "Pull toward your eyes, elbows high", "Pause and squeeze"],
+    "back": "The best counter to desk posture. Do it every upper day.",
+    "focus": { "at": "hand", "cue": "Hands finish beside your ears" },
+    "anim": {
+      "view": "side", "cable": [204, 58], "hold": "grip", "bend": [-1, -1, -1, -1], "tempo": [1, 2], "phases": ["Pull to face", "Return slowly"],
+      "a": { "hip": [120, 107], "torso": -4, "hands": [[163, 64], [165, 64]], "feet": [[110, 170], [128, 170]] },
+      "b": { "hip": [120, 107], "torso": -6, "hands": [[122, 50], [124, 50]], "feet": [[110, 170], [128, 170]] }
+    }
+  },
+  "db-curl": {
+    "name": "Dumbbell curl",
+    "type": "isolation",
+    "muscles": ["Biceps"],
+    "equipment": "Dumbbells",
+    "cues": ["Elbows pinned to your sides", "Curl without swinging", "Lower for 2 seconds"],
+    "back": "If you have to swing, the weight is too heavy.",
+    "focus": { "at": "elbow", "cue": "Elbow stays pinned; only the forearm moves" },
+    "anim": {
+      "view": "side", "arc": true, "hold": "db", "tempo": [1, 2], "phases": ["Curl", "Lower slowly"],
+      "a": { "hip": [120, 107], "torso": 0, "hands": [[121, 110], [123, 110]], "feet": [[118, 170], [122, 170]] },
+      "b": { "hip": [120, 107], "torso": 0, "hands": [[135, 73], [137, 73]], "feet": [[118, 170], [122, 170]] }
+    }
+  },
+  "incline-db-press": {
+    "name": "Incline dumbbell press",
+    "type": "compound",
+    "muscles": ["Upper chest", "Shoulders", "Triceps"],
+    "equipment": "Adjustable bench + dumbbells",
+    "cues": ["Bench at about 30 degrees", "Lower to the sides of your chest", "Press up and slightly in"],
+    "back": "Feet planted, glutes on the bench, only a small natural arch.",
+    "focus": { "at": "hand", "cue": "Dumbbells finish stacked over your shoulders" },
+    "anim": {
+      "view": "side", "hold": "db", "tempo": [2, 1], "phases": ["Lower", "Press"],
+      "gear": ["M122 143H97L44 106M100 143V170"],
+      "a": { "hip": [100, 138], "torso": -55, "hands": [[78, 104], [80, 104]], "feet": [[132, 170], [136, 170]] },
+      "b": { "hip": [100, 138], "torso": -55, "hands": [[68, 70], [70, 70]], "feet": [[132, 170], [136, 170]] }
+    }
+  },
+  "seated-cable-row": {
+    "name": "Seated cable row",
+    "type": "compound",
+    "muscles": ["Lats", "Mid back", "Biceps"],
+    "equipment": "Cable machine",
+    "cues": ["Sit tall, knees soft", "Pull the handle to your belly button", "Shoulders down, chest up"],
+    "back": "Your torso barely moves. Don't rock to shift the weight.",
+    "focus": { "at": "shoulder", "cue": "Shoulders down and back at the finish" },
+    "anim": {
+      "view": "side", "cable": [206, 146], "hold": "grip", "tempo": [1, 2], "phases": ["Row", "Reach forward"],
+      "gear": ["M60 155H110M84 155V170M154 126V170"],
+      "a": { "hip": [88, 150], "torso": 12, "hands": [[138, 120], [140, 120]], "feet": [[148, 146], [150, 146]] },
+      "b": { "hip": [88, 150], "torso": -6, "hands": [[100, 128], [102, 128]], "feet": [[148, 146], [150, 146]] }
+    }
+  },
+  "push-up": {
+    "name": "Push-up",
+    "type": "compound",
+    "muscles": ["Chest", "Triceps", "Core"],
+    "equipment": "Bodyweight",
+    "cues": ["Hands under shoulders, body in one line", "Lower your chest close to the floor", "Can't do 6 clean? Put your hands on a bench"],
+    "back": "Squeeze your glutes so your hips don't sag.",
+    "focus": { "at": "hip", "cue": "Hips stay in line: no sag, no pike" },
+    "anim": {
+      "view": "side", "tempo": [2, 1], "phases": ["Lower", "Push up"],
+      "a": { "hip": [108.2, 141.4], "torso": 65.5, "hands": [[144, 169], [147, 169]], "feet": [[48, 168], [50, 168]] },
+      "b": { "hip": [113.7, 162], "torso": 84.6, "hands": [[144, 169], [147, 169]], "feet": [[48, 168], [50, 168]] }
+    }
+  },
+  "lateral-raise": {
+    "name": "Lateral raise",
+    "type": "isolation",
+    "muscles": ["Side delts"],
+    "equipment": "Dumbbells",
+    "cues": ["Slight bend in the elbows", "Raise to shoulder height, no higher", "Lead with your elbows"],
+    "back": "Light weight, no body swing.",
+    "focus": { "at": "hand", "cue": "Stop at shoulder height" },
+    "anim": {
+      "view": "front", "arc": true, "hold": "db", "tempo": [1, 2], "phases": ["Raise", "Lower slowly"],
+      "a": { "hip": [120, 107], "torso": 0, "hands": [[108, 108], [132, 108]], "feet": [[106, 169], [134, 169]] },
+      "b": { "hip": [120, 107], "torso": 0, "hands": [[78, 70], [162, 70]], "feet": [[106, 169], [134, 169]] }
+    }
+  },
+  "triceps-pushdown": {
+    "name": "Triceps pushdown",
+    "type": "isolation",
+    "muscles": ["Triceps"],
+    "equipment": "Cable",
+    "cues": ["Elbows pinned at your sides", "Push down until your arms are straight", "Control it back up"],
+    "back": "Stand tall; don't lean over the cable.",
+    "focus": { "at": "elbow", "cue": "Elbow stays pinned at your side" },
+    "anim": {
+      "view": "side", "arc": true, "cable": [150, 6], "hold": "grip", "tempo": [1, 2], "phases": ["Push down", "Return slowly"],
+      "a": { "hip": [120, 107], "torso": 6, "hands": [[141, 78], [143, 78]], "feet": [[116, 170], [124, 170]] },
+      "b": { "hip": [120, 107], "torso": 6, "hands": [[129, 109], [131, 109]], "feet": [[116, 170], [124, 170]] }
+    }
+  },
+  "leg-press": {
+    "name": "Leg press",
+    "type": "compound",
+    "muscles": ["Quads", "Glutes"],
+    "equipment": "Leg press machine",
+    "cues": ["Feet shoulder-width, middle of the platform", "Lower until your knees are near 90 degrees", "Press through your whole foot"],
+    "back": "Your lower back stays on the pad. Stop before your hips curl up.",
+    "focus": { "at": "hip", "cue": "Lower back never lifts off the pad" },
+    "anim": {
+      "view": "side", "plate": 49, "tempo": [2, 1], "phases": ["Lower", "Press"],
+      "gear": ["M30 106L80 146H108M92 146V170M112 105L186 42"],
+      "a": { "hip": [80, 140], "torso": -60, "head": -10, "hands": [[86, 146], [88, 146]], "feet": [[108, 108], [110, 108]] },
+      "b": { "hip": [80, 140], "torso": -60, "head": -10, "hands": [[86, 146], [88, 146]], "feet": [[122, 96], [124, 96]] }
+    }
+  },
+  "split-squat": {
+    "name": "Split squat",
+    "type": "compound",
+    "muscles": ["Quads", "Glutes"],
+    "equipment": "Dumbbells",
+    "cues": ["Long stance, both feet pointing forward", "Drop the back knee straight down", "Front heel stays down"],
+    "back": "Torso upright. Hold a rail for balance in week 1.",
+    "focus": { "at": "knee", "cue": "Front knee over the middle of the foot" },
+    "anim": {
+      "view": "side", "hold": "db", "tempo": [2, 1], "phases": ["Lower", "Drive up"],
+      "a": { "hip": [116, 112], "torso": 0, "hands": [[117, 113], [119, 113]], "feet": [[90, 170], [142, 170]] },
+      "b": { "hip": [116, 137], "torso": 4, "hands": [[118, 138], [120, 138]], "feet": [[90, 170], [142, 170]] }
+    }
+  },
+  "hip-thrust": {
+    "name": "Hip thrust",
+    "type": "compound",
+    "muscles": ["Glutes", "Hamstrings"],
+    "equipment": "Bench + dumbbell",
+    "cues": ["Shoulder blades on the bench edge", "Chin tucked, ribs down", "Finish with your glutes, not your back"],
+    "back": "Stop at a straight line from knees to shoulders. Don't over-arch.",
+    "focus": { "at": "hip", "cue": "Finish in a straight line, knees to shoulders" },
+    "anim": {
+      "view": "side", "hold": "kb", "bend": [1, 1, 1, 1], "tempo": [1, 2], "phases": ["Hips up", "Lower slowly"],
+      "gear": ["M146 139H198M154 139V170M190 139V170"],
+      "a": { "hip": [110, 155], "torso": 59.7, "head": -10, "hands": [[112, 150], [114, 150]], "feet": [[66, 169], [68, 169]] },
+      "b": { "hip": [104, 138], "torso": 84.6, "head": -30, "hands": [[106, 133], [108, 133]], "feet": [[66, 169], [68, 169]] }
+    }
+  },
+  "bird-dog": {
+    "name": "Bird dog",
+    "type": "core",
+    "muscles": ["Deep core", "Glutes", "Back"],
+    "equipment": "Floor",
+    "cues": ["Reach the opposite arm and leg long", "Hips level, as if a cup sits on your back", "Pause 2 seconds at full reach"],
+    "back": "A staple of back-rehab programs: core strength with no load on the spine.",
+    "focus": { "at": "hip", "cue": "Hips stay level as the leg reaches" },
+    "anim": {
+      "view": "side", "arc": true, "tempo": [1.5, 1.5], "phases": ["Reach long", "Return"],
+      "a": { "hip": [90, 138], "torso": 70.5, "hands": [[127, 169], [131, 169]], "feet": [[56, 170], [60, 170]] },
+      "b": { "hip": [90, 138], "torso": 70.5, "hands": [[127, 169], [176, 121]], "feet": [[28, 128], [60, 170]] }
+    }
+  },
+  "plank": {
+    "name": "Plank",
+    "type": "core",
+    "muscles": ["Abs", "Core"],
+    "equipment": "Floor",
+    "cues": ["Elbows under shoulders", "Squeeze your glutes and brace", "End the set when your hips sag"],
+    "back": "20 to 30 seconds of perfect form beats 2 minutes of sagging.",
+    "focus": { "at": "hip", "cue": "Hips level with your shoulders" },
+    "anim": {
+      "view": "side", "tempo": [2, 2], "phases": ["Brace and breathe", "Hold the line"],
+      "a": { "hip": [99.3, 153.5], "torso": 76.9, "head": 8, "hands": [[162, 168], [165, 168]], "feet": [[36, 168], [38, 168]] },
+      "b": { "hip": [99.3, 152], "torso": 76.5, "head": 8, "hands": [[162, 168], [165, 168]], "feet": [[36, 168], [38, 168]] }
+    }
+  },
+  "leg-extension": {
+    "name": "Leg extension",
+    "type": "isolation",
+    "muscles": ["Quads"],
+    "equipment": "Leg extension machine",
+    "cues": ["Knee lines up with the machine's pivot", "Kick up until the leg is straight", "Lower for 2 seconds"],
+    "back": "Back against the pad, hands on the handles. No hip lift.",
+    "focus": { "at": "knee", "cue": "Pause 1 s with the knee straight" },
+    "anim": {
+      "view": "side", "arc": true, "tempo": [1, 2], "phases": ["Extend", "Lower slowly"],
+      "gear": ["M88 143H130M108 143V170M95 141L88 90"],
+      "a": { "hip": [110, 138], "torso": -12, "hands": [[112, 146], [114, 146]], "feet": [[140, 169], [142, 169]] },
+      "b": { "hip": [110, 138], "torso": -12, "hands": [[112, 146], [114, 146]], "feet": [[174, 133], [174, 133]] }
+    }
+  },
+  "sumo-squat": {
+    "name": "Sumo squat",
+    "type": "compound",
+    "muscles": ["Quads", "Glutes", "Adductors"],
+    "equipment": "Dumbbell or kettlebell",
+    "cues": ["Wide stance, toes turned out", "Weight hangs straight down between your legs", "Sit down, chest tall"],
+    "back": "Upright torso, so very little load on the lower back.",
+    "focus": { "at": "knee", "cue": "Knees push out over your toes" },
+    "anim": {
+      "view": "front", "hold": "kb", "tempo": [2, 1], "phases": ["Sit down", "Stand up"],
+      "a": { "hip": [120, 109], "torso": 0, "hands": [[118, 112], [122, 112]], "feet": [[98, 169], [142, 169]] },
+      "b": { "hip": [120, 138], "torso": 0, "hands": [[118, 141], [122, 141]], "feet": [[98, 169], [142, 169]] }
+    }
+  },
+  "reverse-lunge": {
+    "name": "Reverse lunge",
+    "type": "compound",
+    "muscles": ["Quads", "Glutes"],
+    "equipment": "Dumbbells",
+    "cues": ["Step back, not out", "Drop the back knee toward the floor", "Push through the front heel to stand"],
+    "back": "Easier on the knees and back than a forward lunge.",
+    "focus": { "at": "knee", "cue": "Front shin stays nearly vertical" },
+    "anim": {
+      "view": "side", "hold": "db", "tempo": [1.5, 1.2], "phases": ["Step back", "Drive up"],
+      "a": { "hip": [128, 107], "torso": 0, "hands": [[129, 110], [131, 110]], "feet": [[126, 170], [130, 170]] },
+      "b": { "hip": [98, 136], "torso": 4, "hands": [[101, 139], [103, 139]], "feet": [[66, 170], [130, 170]] }
+    }
+  }
+}

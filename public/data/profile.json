@@ -1,0 +1,19 @@
+{
+  "sex": "male",
+  "ageRange": "18–29",
+  "weightKg": 62,
+  "heightCm": 171,
+  "inactiveYears": 4,
+  "goal": "build muscle, improve posture, ease back pain",
+  "daysPerWeek": 6,
+  "watch": [
+    "desk-job back pain (no injury)"
+  ],
+  "unknown": [
+    "exact age",
+    "time per session",
+    "gym equipment",
+    "diet"
+  ],
+  "job": "desk"
+}

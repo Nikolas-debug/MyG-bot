@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>myG · Your gym comeback plan</title>
+  <meta name="description" content="A 4-week, 6-day gym comeback plan with animated exercise demos. Back-safe, built to add muscle and fix desk posture.">
+  <meta name="theme-color" content="#1f1633">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="alternate" hreflang="es-CO" href="/es/">
+  <link rel="alternate" hreflang="x-default" href="/en/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/json" id="i18n">{"lang":"en","overlay":null,"t":{"currency":"USD","dow":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"load_error":"The plan didn't load. Reload the page; if it keeps failing, the data files are missing from this deploy.","p_weight":"weight","p_height":"height","p_bmi":"bmi","p_age":"age","p_off":"off","p_goal":"goal","p_days":"days","p_watch":"watch","years":"~{n} years","per_week":"{n} / week","week_n":"Week {n}","current":"Current","n_sets":"{n} sets","rir":"{n} reps in reserve","rest_day":"Rest","today":"Today","never_skip":"Never skip","next_payment":"Next payment","days_left":{"one":"{n} day left","other":"{n} days left"},"per_month":"Per month","spent":"Spent so far","per_planned":"Per planned workout","per_logged":"Per logged workout","log_first":"Log one first","start_session":"Start session","pause":"Pause","resume":"Resume","rest_timer":"Rest {t}","rest_over":"Rest is over. Next set.","water":"Water break: take a few sips.","saved":"Saved: {m} min, {s} sets. Nice work.","sets_progress":"{n}/{t} sets","rest_s":"{n} s rest","log_set_n":"Log set {n} of {t}","all_done":"All sets done","sets_done_aria":"{n} of {t} sets done","pause_anim":"Pause animation","play_anim":"Play animation","zoom":"Zoom:","f_sets":"Sets × reps","f_rest":"Rest","f_none":"None","f_stop":"Stop with","f_easy":"Easy pace","reps_left":"{n} reps left","about_min":"about {n} min","off_today":"Rest day today; this is your next session.","phase":"{label} · {n} s","wu":"WU"}}</script>
+  <script type="module" src="/home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#plan">Skip to the plan</a>
+
+  <header class="nav wrap">
+    <a class="logo" href="./">myG</a>
+    <span class="badge">Beta</span>
+    <a class="lang-switch" href="/es/" hreflang="es-CO" lang="es-CO">Español</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Your gym <mark>comeback</mark>, six days a&nbsp;week.</h1>
+          <p class="lead">Four years off, four weeks to get back. Back-safe lifts for a desk-job back, light loads first, a little more every week.</p>
+          <div class="actions">
+            <a class="btn btn-inv" href="workout.html">Start today's workout</a>
+            <a class="btn btn-ghost" href="#plan">See the plan</a>
+          </div>
+        </div>
+        <div class="profile">
+          <p class="file">profile.json</p>
+          <dl id="profile"></dl>
+        </div>
+      </div>
+      <div class="sticker" aria-hidden="true"><svg></svg></div>
+    </section>
+
+    <section class="plan" id="plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <h2 id="plan-title">Four weeks back</h2>
+        <p class="plan-lead">Start lighter than feels useful. Each week adds a set or takes away a spare rep, never both. Pick the week you're on.</p>
+        <ol class="tiers" id="tiers"></ol>
+        <div class="plan-grid">
+          <div>
+            <h3>Your week</h3>
+            <ol class="week" id="schedule"></ol>
+          </div>
+          <div>
+            <h3>Rules that keep you coming back</h3>
+            <dl class="rules" id="rules"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="money" id="membership" aria-labelledby="mem-title">
+      <div class="wrap money-grid">
+        <div>
+          <h2 id="mem-title">Membership</h2>
+          <p class="plan-lead">What the gym costs, when it renews, and what each workout really costs you. Saved on this device only.</p>
+        </div>
+        <div class="mem-card">
+          <form id="mem-form" class="mem-form">
+            <label>Price
+              <input name="price" type="number" inputmode="decimal" min="0" step="any" required>
+            </label>
+            <label>Currency
+              <select name="currency"><option>COP</option><option>USD</option><option>EUR</option><option>MXN</option></select>
+            </label>
+            <label>Billing
+              <select name="period"><option value="1">Monthly</option><option value="3">Every 3 months</option><option value="6">Every 6 months</option><option value="12">Yearly</option></select>
+            </label>
+            <label>First payment
+              <input name="start" type="date" required>
+            </label>
+            <button class="btn btn-dark" type="submit">Save membership</button>
+          </form>
+          <div id="mem-view" hidden>
+            <dl class="mem-stats" id="mem-stats"></dl>
+            <button class="btn btn-soft" id="mem-edit" type="button">Edit membership</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="squiggle" aria-hidden="true"></div>
+    <div class="wrap foot-row">
+      <a class="brand" href="https://stonemills.dev" rel="noopener">
+        <img src="https://imagedelivery.net/gN1BKhV7I7h5qJ3c9h5KBw/d87e5843-6bf8-4c7e-3ae8-547030a26d00/w=128" width="64" height="48" alt="">
+        <span>© 2026 Stonemills</span>
+      </a>
+      <p>General guidance, not medical advice.</p>
+    </div>
+  </footer>
+</body>
+</html>
