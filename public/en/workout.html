@@ -6,15 +6,15 @@
   <title>myG · Workout</title>
   <meta name="description" content="Today's workout: animated demos, a zoom on the detail that matters, set logging and a session timer.">
   <meta name="theme-color" content="#150f23">
-  <link rel="alternate" hreflang="en" href="/en/workout.html">
-  <link rel="alternate" hreflang="es-CO" href="/es/workout.html">
-  <link rel="alternate" hreflang="x-default" href="/en/workout.html">
+  <link rel="alternate" hreflang="en" href="https://myg-bot.blue-whale-labs.workers.dev/en/workout">
+  <link rel="alternate" hreflang="es-CO" href="https://myg-bot.blue-whale-labs.workers.dev/es/workout">
+  <link rel="alternate" hreflang="x-default" href="https://myg-bot.blue-whale-labs.workers.dev/en/workout">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/json" id="i18n">{"lang":"en","overlay":null,"t":{"currency":"USD","dow":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"load_error":"The plan didn't load. Reload the page; if it keeps failing, the data files are missing from this deploy.","p_weight":"weight","p_height":"height","p_bmi":"bmi","p_age":"age","p_off":"off","p_goal":"goal","p_days":"days","p_watch":"watch","years":"~{n} years","per_week":"{n} / week","week_n":"Week {n}","current":"Current","n_sets":"{n} sets","rir":"{n} reps in reserve","rest_day":"Rest","today":"Today","never_skip":"Never skip","next_payment":"Next payment","days_left":{"one":"{n} day left","other":"{n} days left"},"per_month":"Per month","spent":"Spent so far","per_planned":"Per planned workout","per_logged":"Per logged workout","log_first":"Log one first","start_session":"Start session","pause":"Pause","resume":"Resume","rest_timer":"Rest {t}","rest_over":"Rest is over. Next set.","water":"Water break: take a few sips.","saved":"Saved: {m} min, {s} sets. Nice work.","sets_progress":"{n}/{t} sets","rest_s":"{n} s rest","log_set_n":"Log set {n} of {t}","all_done":"All sets done","sets_done_aria":"{n} of {t} sets done","pause_anim":"Pause animation","play_anim":"Play animation","zoom":"Zoom:","f_sets":"Sets × reps","f_rest":"Rest","f_none":"None","f_stop":"Stop with","f_easy":"Easy pace","reps_left":"{n} reps left","about_min":"about {n} min","off_today":"Rest day today; this is your next session.","phase":"{label} · {n} s","wu":"WU"}}</script>
+  <script type="application/json" id="i18n">{"lang":"en","overlay":null,"t":{"currency":"USD","dow":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"load_error":"The plan didn't load. Reload the page; if it keeps failing, the data files are missing from this deploy.","p_weight":"weight","p_height":"height","p_bmi":"bmi","p_age":"age","p_off":"off","p_goal":"goal","p_days":"days","p_watch":"watch","years":"~{n} years","per_week":"{n} / week","week_n":"Week {n}","current":"Current","n_sets":"{n} sets","rir":"{n} reps in reserve","rest_day":"Rest","today":"Today","never_skip":"Never skip","next_payment":"Next payment","days_left":{"one":"{n} day left","other":"{n} days left"},"per_month":"Per month","spent":"Spent so far","per_planned":"Per planned workout","per_logged":"Per logged workout","log_first":"Log one first","start_session":"Start session","pause":"Pause","resume":"Resume","rest_timer":"Rest {t}","rest_over":"Rest is over. Next set.","water":"Water break: take a few sips.","saved":"Saved: {m} min, {s} sets. Nice work.","sets_progress":"{n}/{t} sets","rest_s":"{n} s rest","log_set_n":"Log set {n} of {t}","all_done":"All sets done","sets_done_aria":"{n} of {t} sets done","pause_anim":"Pause animation","play_anim":"Play animation","zoom":"Zoom:","f_sets":"Sets × reps","f_rest":"Rest","f_none":"None","f_stop":"Stop with","f_easy":"Easy pace","reps_left":"{n} reps left","about_min":"about {n} min","off_today":"Rest day today; this is your next session.","phase":"{label} · {n} s","wu":"WU","cd":"CD"}}</script>
   <script type="module" src="/workout.js"></script>
 </head>
 <body class="app">
@@ -23,7 +23,7 @@
   <header class="session-bar">
     <div class="wrap session-row">
       <a class="logo" href="./">myG</a>
-      <a class="lang-switch" href="/es/workout.html" hreflang="es-CO" lang="es-CO">Español</a>
+      <a class="lang-switch" href="/es/workout" hreflang="es-CO" lang="es-CO">Español</a>
       <p class="clock" id="clock" aria-label="Session time">00:00</p>
       <p class="rest" id="rest" hidden></p>
       <div class="session-actions">

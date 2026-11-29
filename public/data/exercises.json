@@ -343,5 +343,47 @@
       "a": { "hip": [128, 107], "torso": 0, "hands": [[129, 110], [131, 110]], "feet": [[126, 170], [130, 170]] },
       "b": { "hip": [98, 136], "torso": 4, "hands": [[101, 139], [103, 139]], "feet": [[66, 170], [130, 170]] }
     }
+  },
+  "childs-pose": {
+    "name": "Child's pose",
+    "type": "mobility",
+    "muscles": ["Lower back", "Lats"],
+    "equipment": "Floor",
+    "cues": ["Start on hands and knees", "Sit your hips back toward your heels", "Arms stay long, forehead toward the floor"],
+    "back": "Gently lengthens a tight lower back. Stop short of any pinch.",
+    "focus": { "at": "hip", "cue": "Hips sink back toward the heels" },
+    "anim": {
+      "view": "side", "tempo": [3, 3], "phases": ["Sit back", "Return"],
+      "a": { "hip": [77, 140], "torso": 75, "head": 15, "hands": [[138, 166], [142, 166]], "feet": [[56, 170], [60, 170]] },
+      "b": { "hip": [60, 153], "torso": 80, "head": 25, "hands": [[138, 166], [142, 166]], "feet": [[56, 170], [60, 170]] }
+    }
+  },
+  "hip-flexor-stretch": {
+    "name": "Kneeling hip flexor stretch",
+    "type": "mobility",
+    "muscles": ["Hip flexors", "Quads"],
+    "equipment": "Floor or mat",
+    "cues": ["Back knee down, front foot flat", "Squeeze the back glute and tuck the hips", "Shift forward until the front of the hip stretches"],
+    "back": "Sitting all day shortens these muscles and tugs on the lower back. Keep the ribs down; don't arch.",
+    "focus": { "at": "hip", "cue": "Squeeze the back glute, hips slide forward" },
+    "anim": {
+      "view": "side", "tempo": [3, 3], "phases": ["Hips forward", "Ease back"],
+      "a": { "hip": [95, 138], "torso": 0, "hands": [[106, 124], [108, 124]], "feet": [[62, 168], [128, 170]] },
+      "b": { "hip": [105, 140], "torso": -4, "hands": [[114, 126], [116, 126]], "feet": [[62, 168], [128, 170]] }
+    }
+  },
+  "doorway-chest-stretch": {
+    "name": "Doorway chest stretch",
+    "type": "mobility",
+    "muscles": ["Chest", "Front shoulders"],
+    "equipment": "Door frame or rack upright",
+    "cues": ["Forearm on the frame, elbow at shoulder height", "Step through with the same-side foot", "Lean until the chest stretches, shoulders down"],
+    "back": "Opens a chest pulled tight by desk hunching, so the upper back can sit up straight.",
+    "focus": { "at": "shoulder", "cue": "Forearm stays on the frame, chest moves forward" },
+    "anim": {
+      "view": "side", "bend": [1, -1, -1, -1], "tempo": [3, 3], "phases": ["Lean through", "Ease back"],
+      "a": { "hip": [120, 108], "torso": 0, "hands": [[122, 111], [96, 43]], "feet": [[114, 170], [128, 170]] },
+      "b": { "hip": [126, 108], "torso": 8, "hands": [[132, 112], [96, 43]], "feet": [[114, 170], [128, 170]] }
+    }
   }
 }

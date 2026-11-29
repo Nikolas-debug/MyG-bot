@@ -40,7 +40,12 @@
     "log_set": "Log set",
     "sets_done": "Sets done",
     "back": "Back:",
-    "exercises": "Exercises"
+    "exercises": "Exercises",
+    "nf_title": "Page not found · myG",
+    "nf_h1": "This page skipped <mark>leg day</mark>.",
+    "nf_lead": "It isn't here. Maybe it moved, maybe it never existed. Your plan is right where you left it.",
+    "nf_home": "Back to the plan",
+    "nf_workout": "Today's workout"
   },
   "js": {
     "currency": "USD",
@@ -105,6 +110,7 @@
     "about_min": "about {n} min",
     "off_today": "Rest day today; this is your next session.",
     "phase": "{label} · {n} s",
-    "wu": "WU"
+    "wu": "WU",
+    "cd": "CD"
   }
 }

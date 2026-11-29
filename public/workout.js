@@ -200,9 +200,9 @@ function renderList(animate) {
   list.innerHTML = items(dayById(state.day)).map((it, i) => {
     const total = setsOf(it), k = done(i), complete = k >= total;
     return `<li><button type="button" class="ex${complete ? ' done' : ''}" data-i="${i}" aria-pressed="${i === state.idx}">
-      <span class="n">${complete ? ICON.check : it.warmup ? t('wu') : ++n}</span>
+      <span class="n">${complete ? ICON.check : it.tag ? t(it.tag) : ++n}</span>
       <span class="name">${esc(EX[it.ex].name)}</span>
-      <span class="meta">${k ? t('sets_progress', { n: k, t: total }) : `${total} × ${esc(it.reps)}`} · ${esc(it.warmup ? it.note : t('rest_s', { n: it.rest }))}</span>
+      <span class="meta">${k ? t('sets_progress', { n: k, t: total }) : `${total} × ${esc(it.reps)}`} · ${esc(it.tag ? it.note : t('rest_s', { n: it.rest }))}</span>
     </button></li>`;
   }).join('');
   if (animate && !reduce) {
@@ -222,8 +222,8 @@ function renderStage(animate) {
   $('#focus-cue').innerHTML = `<strong>${t('zoom')}</strong> ${esc(ex.focus.cue)}`;
   $('#facts').innerHTML = `
     <div><dt>${t('f_sets')}</dt><dd>${setsOf(it)} × ${esc(it.reps)}</dd></div>
-    <div><dt>${t('f_rest')}</dt><dd>${it.warmup ? t('f_none') : `${it.rest} s`}</dd></div>
-    <div><dt>${t('f_stop')}</dt><dd>${it.warmup ? t('f_easy') : t('reps_left', { n: wk.rir })}</dd></div>`;
+    <div><dt>${t('f_rest')}</dt><dd>${it.tag ? t('f_none') : `${it.rest} s`}</dd></div>
+    <div><dt>${t('f_stop')}</dt><dd>${it.tag ? t('f_easy') : t('reps_left', { n: wk.rir })}</dd></div>`;
   $('#cues').innerHTML = ex.cues.map((c) => `<li>${esc(c)}</li>`).join('');
   $('#back').textContent = ex.back;
   $('#prev').disabled = state.idx === 0;

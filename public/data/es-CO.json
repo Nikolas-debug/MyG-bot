@@ -556,6 +556,75 @@
           "Sube"
         ]
       }
+    },
+    "childs-pose": {
+      "name": "Postura del niño",
+      "muscles": [
+        "Zona lumbar",
+        "Dorsales"
+      ],
+      "equipment": "Piso",
+      "cues": [
+        "Empieza en cuatro apoyos",
+        "Lleva la cadera hacia los talones",
+        "Brazos largos, frente hacia el piso"
+      ],
+      "back": "Estira suave una zona lumbar tensa. Para antes de sentir un pinchazo.",
+      "focus": {
+        "cue": "La cadera baja hacia los talones"
+      },
+      "anim": {
+        "phases": [
+          "Siéntate atrás",
+          "Vuelve"
+        ]
+      }
+    },
+    "hip-flexor-stretch": {
+      "name": "Estiramiento de flexores de cadera de rodillas",
+      "muscles": [
+        "Flexores de cadera",
+        "Cuádriceps"
+      ],
+      "equipment": "Piso o colchoneta",
+      "cues": [
+        "Rodilla de atrás en el piso, pie de adelante plano",
+        "Aprieta el glúteo de atrás y mete la cadera",
+        "Avanza hasta sentir el estiramiento delante de la cadera"
+      ],
+      "back": "Estar sentado todo el día acorta estos músculos y jala la zona lumbar. Costillas abajo; no arquees.",
+      "focus": {
+        "cue": "Aprieta el glúteo de atrás, la cadera avanza"
+      },
+      "anim": {
+        "phases": [
+          "Cadera adelante",
+          "Vuelve"
+        ]
+      }
+    },
+    "doorway-chest-stretch": {
+      "name": "Estiramiento de pecho en el marco",
+      "muscles": [
+        "Pecho",
+        "Hombros frontales"
+      ],
+      "equipment": "Marco de puerta o poste del rack",
+      "cues": [
+        "Antebrazo en el marco, codo a la altura del hombro",
+        "Da un paso con el pie del mismo lado",
+        "Inclínate hasta sentir el pecho, hombros abajo"
+      ],
+      "back": "Abre un pecho cerrado por encorvarte en el escritorio, para que la espalda alta se enderece.",
+      "focus": {
+        "cue": "El antebrazo queda en el marco, el pecho avanza"
+      },
+      "anim": {
+        "phases": [
+          "Inclínate",
+          "Vuelve"
+        ]
+      }
     }
   },
   "program": {
@@ -590,6 +659,20 @@
           {},
           {},
           {}
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       },
       "lower-a": {
@@ -609,6 +692,20 @@
           {
             "reps": "6 / lado"
           }
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       },
       "upper-b": {
@@ -627,6 +724,20 @@
           {},
           {},
           {}
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       },
       "lower-b": {
@@ -648,6 +759,20 @@
             "reps": "6 / lado"
           },
           {}
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       },
       "posture": {
@@ -670,6 +795,20 @@
           {
             "reps": "6 / lado"
           }
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       },
       "leg-day": {
@@ -690,6 +829,20 @@
           },
           {},
           {}
+        ],
+        "cooldown": [
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "30 s / lado",
+            "note": "sostén, respira lento"
+          },
+          {
+            "reps": "45 s",
+            "note": "sostén, respira lento"
+          }
         ]
       }
     },

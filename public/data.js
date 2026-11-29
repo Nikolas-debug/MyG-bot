@@ -61,7 +61,7 @@ export async function loadAll() {
   return {
     EX, PLAN, ME, dayById, todayIdx, nextIdx,
     week: Number.isInteger(w) && w >= 1 && w <= PLAN.weeks.length ? w : 1,
-    items: (d) => [...d.warmup.map((x) => ({ ...x, warmup: true })), ...d.items],
+    items: (d) => [...d.warmup.map((x) => ({ ...x, tag: 'wu' })), ...d.items, ...(d.cooldown ?? []).map((x) => ({ ...x, tag: 'cd' }))],
   };
 }
 

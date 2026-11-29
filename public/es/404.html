@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Página no encontrada · myG</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f1633">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..800&family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module">
+    import { createFigure, fitBox } from '/stickman.js';
+    // Decoration only: if the data can't load, the page still works without the figure.
+    try {
+      const anim = (await (await fetch('/data/exercises.json')).json())['dead-bug'].anim;
+      const fig = createFigure(document.querySelector('.nf-sticker svg'), { viewBox: fitBox(anim) });
+      fig.set(anim);
+      matchMedia('(prefers-reduced-motion: reduce)').matches ? fig.show(1) : fig.play();
+    } catch {}
+  </script>
+</head>
+<body class="nf">
+  <main class="nf-main wrap">
+    <a class="logo nf-logo" href="/es/">myG</a>
+    <div class="nf-sticker" aria-hidden="true"><svg></svg></div>
+    <p class="nf-code">404</p>
+    <h1>Esta página se saltó el <mark>día de pierna</mark>.</h1>
+    <p class="lead">No está aquí. Tal vez se movió o nunca existió. Tu plan sigue donde lo dejaste.</p>
+    <div class="actions">
+      <a class="btn btn-inv" href="/es/">Volver al plan</a>
+      <a class="btn btn-ghost" href="/es/workout">Entreno de hoy</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,2 +1,6 @@
 *.md
 .impeccable/
+.wrangler/
+node_modules/
+test-results/
+playwright-report/

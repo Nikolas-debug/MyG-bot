@@ -39,7 +39,7 @@
       "dow": "Mon",
       "name": "Upper A",
       "focus": "Back, chest, shoulders, arms",
-      "minutes": 50,
+      "minutes": 55,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -74,6 +74,26 @@
           "reps": "10–12",
           "rest": 60
         }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
       ]
     },
     {
@@ -81,7 +101,7 @@
       "dow": "Tue",
       "name": "Lower A",
       "focus": "Legs, glutes, core",
-      "minutes": 50,
+      "minutes": 55,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -111,6 +131,26 @@
           "reps": "6 / side",
           "rest": 45
         }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
       ]
     },
     {
@@ -118,7 +158,7 @@
       "dow": "Wed",
       "name": "Upper B",
       "focus": "Chest, back, shoulders, arms",
-      "minutes": 50,
+      "minutes": 55,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -153,6 +193,26 @@
           "reps": "10–12",
           "rest": 60
         }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
       ]
     },
     {
@@ -160,7 +220,7 @@
       "dow": "Thu",
       "name": "Lower B",
       "focus": "Glutes, hamstrings, core",
-      "minutes": 45,
+      "minutes": 50,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -190,6 +250,26 @@
           "reps": "20–30 s",
           "rest": 45
         }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
       ]
     },
     {
@@ -197,7 +277,7 @@
       "dow": "Fri",
       "name": "Posture",
       "focus": "Upper back, core, mobility. Light day",
-      "minutes": 35,
+      "minutes": 40,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -237,6 +317,26 @@
           "reps": "6 / side",
           "rest": 45
         }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
       ]
     },
     {
@@ -245,7 +345,7 @@
       "name": "Leg day",
       "meme": true,
       "focus": "Quads, glutes, hamstrings. Never skip it",
-      "minutes": 55,
+      "minutes": 60,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -279,6 +379,26 @@
           "ex": "lying-leg-curl",
           "reps": "10–12",
           "rest": 60
+        }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
         }
       ]
     }

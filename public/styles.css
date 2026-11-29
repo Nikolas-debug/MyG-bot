@@ -409,7 +409,14 @@ h2, .day-title {
   border-bottom: 1px solid var(--hair-violet);
   padding-top: env(safe-area-inset-top, 0px);
 }
-.session-row { display: flex; align-items: center; gap: 16px; min-height: 68px; }
+.session-row {
+  display: flex; align-items: center; gap: 16px; min-height: 68px;
+  /* Swipe sideways when the controls don't fit (session running + rest timer on a phone) */
+  overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  padding-inline: 4px; margin-inline: auto; /* room for focus rings at the scroll edges */
+}
+.session-row::-webkit-scrollbar { display: none; }
+.session-row > * { flex-shrink: 0; white-space: nowrap; }
 .clock { font: 700 22px/1 var(--mono); font-variant-numeric: tabular-nums; color: var(--muted); margin-left: auto; transition: color 200ms ease; }
 .running .clock { color: #fff; }
 .rest { font: 600 13px/1 var(--mono); padding: 6px 10px; border-radius: 4px; background: var(--pink); color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -468,7 +475,7 @@ h2, .day-title {
   .money-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
 @media (max-width: 640px) {
-  .session-row { gap: 10px; min-height: 60px; }
+  .session-row { gap: 10px; min-height: 60px; padding-right: 28px; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
   .session-row .logo { font-size: 22px; }
   .clock { font-size: 18px; }
   .session-actions .btn { padding-inline: 12px; }
@@ -493,3 +500,18 @@ h2, .day-title {
 .nav .lang-switch { margin-left: auto; }
 @media (hover: hover) and (pointer: fine) { .lang-switch:hover { color: #fff; background: var(--faint); } }
 @media (max-width: 640px) { .session-row .lang-switch { padding: 0 6px; font-size: 13px; } }
+
+/* 404 */
+.nf { min-height: 100svh; display: grid; place-items: center; }
+.nf-main { display: grid; justify-items: center; text-align: center; padding-block: 48px; }
+.nf-logo { font-size: 44px; margin-bottom: 40px; }
+.nf-sticker {
+  width: 180px; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: #fff; border: 3px solid var(--pink); rotate: -6deg;
+  animation: pop 500ms var(--ease-out) 120ms both;
+}
+.nf-sticker svg { width: 100%; height: 100%; display: block; }
+.nf-code { margin-top: 28px; font: 700 14px/1 var(--mono); letter-spacing: 0.2em; color: var(--muted); }
+.nf h1 { margin-top: 12px; max-width: 16ch; font-size: clamp(2.25rem, 1.4rem + 3vw, 3.75rem); }
+.nf .lead { margin-inline: auto; }
+.nf .actions { justify-content: center; }

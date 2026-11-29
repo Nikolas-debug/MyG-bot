@@ -5,10 +5,9 @@ const LOCALES = [
   { code: 'en', dir: 'en', overlay: null },
   { code: 'es-CO', dir: 'es', overlay: 'es-CO.json' },
 ];
-const PAGES = ['index.html', 'workout.html'];
+const PAGES = ['index.html', 'workout.html', '404.html'];
 const DEFAULT = LOCALES[0];
-// shortcut: hreflang URLs are root-relative; Google wants absolute ones. Set ORIGIN once the domain exists.
-const ORIGIN = '';
+const ORIGIN = 'https://myg-bot.blue-whale-labs.workers.dev'; // hreflang needs absolute URLs
 
 const read = (p) => readFileSync(new URL(p, import.meta.url), 'utf8');
 const strings = Object.fromEntries(LOCALES.map((l) => [l.code, JSON.parse(read(`i18n/${l.code}.json`))]));
@@ -19,7 +18,8 @@ for (const l of LOCALES) for (const part of ['page', 'js']) {
   if (missing.length) throw new Error(`i18n/${l.code}.json ${part} is missing: ${missing.join(', ')}`);
 }
 
-const pageUrl = (l, page) => `${ORIGIN}/${l.dir}/${page === 'index.html' ? '' : page}`;
+// Clean URLs: Cloudflare serves /es/workout for workout.html (and redirects the .html form).
+const pageUrl = (l, page) => `${ORIGIN}/${l.dir}/${page === 'index.html' ? '' : page.replace('.html', '')}`;
 
 for (const l of LOCALES) {
   mkdirSync(new URL(`public/${l.dir}/`, import.meta.url), { recursive: true });
@@ -33,9 +33,10 @@ for (const l of LOCALES) {
     const vars = {
       ...strings[l.code].page,
       lang: l.code,
+      dir: l.dir,
       alternates,
       i18n: `<script type="application/json" id="i18n">${config}</script>`,
-      switch_href: pageUrl(other, page),
+      switch_href: pageUrl(other, page).slice(ORIGIN.length),
       switch_lang: other.code,
     };
     const html = read(`src/${page}`).replace(/\{\{(\w+)\}\}/g, (_, k) => {
@@ -67,4 +68,6 @@ ${LOCALES.map((x) => `  <link rel="alternate" hreflang="${x.code}" href="${pageU
 </body>
 </html>
 `);
+// Paths outside /en/ and /es/ get the default language's 404 (Cloudflare serves the nearest 404.html).
+writeFileSync(new URL('public/404.html', import.meta.url), read(`public/${DEFAULT.dir}/404.html`));
 console.log(`Built ${LOCALES.length * PAGES.length} pages + root redirect.`);

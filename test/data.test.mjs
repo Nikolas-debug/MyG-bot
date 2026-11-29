@@ -9,7 +9,7 @@ const EX = load('exercises'), PLAN = load('program');
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 
 test('every program exercise exists and has an animation', () => {
-  for (const d of PLAN.days) for (const it of [...d.warmup, ...d.items]) {
+  for (const d of PLAN.days) for (const it of [...d.warmup, ...d.items, ...d.cooldown]) {
     assert.ok(EX[it.ex], `${d.id}: missing ${it.ex}`);
     assert.equal(EX[it.ex].anim.phases.length, 2, it.ex);
   }

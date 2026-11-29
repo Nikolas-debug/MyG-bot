@@ -48,7 +48,7 @@ $('#schedule').innerHTML = PLAN.schedule.map((id, i) => {
   const d = dayById(id), today = i === todayIdx ? `<span class="tag">${t('today')}</span>` : '';
   if (!d) return `<li><span class="d">${DOW[i]}</span><span class="what">${t('rest_day')}</span>${today}</li>`;
   const name = d.meme ? `<mark>${esc(d.name)}</mark><span class="never">${t('never_skip')}</span>` : esc(d.name);
-  return `<li class="train${i === todayIdx ? ' today' : ''}"><a href="workout.html?day=${d.id}"><span class="d">${DOW[i]}</span><span class="what">${name}</span>${today}</a></li>`;
+  return `<li class="train${i === todayIdx ? ' today' : ''}"><a href="workout?day=${d.id}"><span class="d">${DOW[i]}</span><span class="what">${name}</span>${today}</a></li>`;
 }).join('');
 $('#rules').innerHTML = PLAN.rules.map((r) => `<div><dt>${esc(r.title)}</dt><dd>${esc(r.text)}</dd></div>`).join('');
 

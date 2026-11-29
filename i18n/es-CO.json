@@ -40,7 +40,12 @@
     "log_set": "Registrar serie",
     "sets_done": "Series hechas",
     "back": "Espalda:",
-    "exercises": "Ejercicios"
+    "exercises": "Ejercicios",
+    "nf_title": "Página no encontrada · myG",
+    "nf_h1": "Esta página se saltó el <mark>día de pierna</mark>.",
+    "nf_lead": "No está aquí. Tal vez se movió o nunca existió. Tu plan sigue donde lo dejaste.",
+    "nf_home": "Volver al plan",
+    "nf_workout": "Entreno de hoy"
   },
   "js": {
     "currency": "COP",
@@ -105,6 +110,7 @@
     "about_min": "unos {n} min",
     "off_today": "Hoy es día de descanso; esta es tu próxima sesión.",
     "phase": "{label} · {n} s",
-    "wu": "CAL"
+    "wu": "CAL",
+    "cd": "EST"
   }
 }
