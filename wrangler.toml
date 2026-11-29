@@ -1,4 +1,6 @@
-# Cloudflare Pages: run `node build.mjs` first, then `npx wrangler pages deploy`.
+# Cloudflare Workers, static assets only. Build: `node build.mjs`. Deploy: `npx wrangler deploy`.
 name = "myg"
-pages_build_output_dir = "public"
 compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
