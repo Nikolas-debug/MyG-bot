@@ -644,7 +644,7 @@
     ],
     "days": {
       "upper-a": {
-        "dow": "Lun",
+        "dow": "Mar",
         "name": "Superior A",
         "focus": "Espalda, pecho, hombros, brazos",
         "warmup": [
@@ -676,7 +676,7 @@
         ]
       },
       "lower-a": {
-        "dow": "Mar",
+        "dow": "Sáb",
         "name": "Inferior A",
         "focus": "Piernas, glúteos, core",
         "warmup": [
@@ -812,7 +812,7 @@
         ]
       },
       "leg-day": {
-        "dow": "Sáb",
+        "dow": "Lun",
         "name": "Día de pierna",
         "focus": "Cuádriceps, glúteos, isquiotibiales. Nunca te lo saltes",
         "warmup": [

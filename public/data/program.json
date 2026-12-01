@@ -25,18 +25,81 @@
     }
   ],
   "schedule": [
+    "leg-day",
     "upper-a",
-    "lower-a",
     "upper-b",
     "lower-b",
     "posture",
-    "leg-day",
+    "lower-a",
     "rest"
   ],
   "days": [
     {
-      "id": "upper-a",
+      "id": "leg-day",
       "dow": "Mon",
+      "name": "Leg day",
+      "meme": true,
+      "focus": "Quads, glutes, hamstrings. Never skip it",
+      "minutes": 60,
+      "warmup": [
+        {
+          "ex": "cat-cow",
+          "sets": 1,
+          "reps": "8 slow",
+          "note": "after 5 min easy bike"
+        }
+      ],
+      "items": [
+        {
+          "ex": "leg-press",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "sumo-squat",
+          "reps": "10–12",
+          "rest": 90
+        },
+        {
+          "ex": "reverse-lunge",
+          "reps": "8 / leg",
+          "rest": 90
+        },
+        {
+          "ex": "leg-extension",
+          "reps": "12–15",
+          "rest": 60
+        },
+        {
+          "ex": "lying-leg-curl",
+          "reps": "10–12",
+          "rest": 60
+        }
+      ],
+      "cooldown": [
+        {
+          "ex": "hip-flexor-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "doorway-chest-stretch",
+          "sets": 1,
+          "reps": "30 s / side",
+          "note": "hold, breathe slowly"
+        },
+        {
+          "ex": "childs-pose",
+          "sets": 1,
+          "reps": "45 s",
+          "note": "hold, breathe slowly"
+        }
+      ]
+    },
+    {
+      "id": "upper-a",
+      "dow": "Tue",
       "name": "Upper A",
       "focus": "Back, chest, shoulders, arms",
       "minutes": 55,
@@ -73,63 +136,6 @@
           "ex": "db-curl",
           "reps": "10–12",
           "rest": 60
-        }
-      ],
-      "cooldown": [
-        {
-          "ex": "hip-flexor-stretch",
-          "sets": 1,
-          "reps": "30 s / side",
-          "note": "hold, breathe slowly"
-        },
-        {
-          "ex": "doorway-chest-stretch",
-          "sets": 1,
-          "reps": "30 s / side",
-          "note": "hold, breathe slowly"
-        },
-        {
-          "ex": "childs-pose",
-          "sets": 1,
-          "reps": "45 s",
-          "note": "hold, breathe slowly"
-        }
-      ]
-    },
-    {
-      "id": "lower-a",
-      "dow": "Tue",
-      "name": "Lower A",
-      "focus": "Legs, glutes, core",
-      "minutes": 55,
-      "warmup": [
-        {
-          "ex": "cat-cow",
-          "sets": 1,
-          "reps": "8 slow",
-          "note": "after 5 min easy bike"
-        }
-      ],
-      "items": [
-        {
-          "ex": "goblet-squat",
-          "reps": "8–12",
-          "rest": 90
-        },
-        {
-          "ex": "db-rdl",
-          "reps": "8–10",
-          "rest": 90
-        },
-        {
-          "ex": "glute-bridge",
-          "reps": "12–15",
-          "rest": 60
-        },
-        {
-          "ex": "dead-bug",
-          "reps": "6 / side",
-          "rest": 45
         }
       ],
       "cooldown": [
@@ -340,12 +346,11 @@
       ]
     },
     {
-      "id": "leg-day",
+      "id": "lower-a",
       "dow": "Sat",
-      "name": "Leg day",
-      "meme": true,
-      "focus": "Quads, glutes, hamstrings. Never skip it",
-      "minutes": 60,
+      "name": "Lower A",
+      "focus": "Legs, glutes, core",
+      "minutes": 55,
       "warmup": [
         {
           "ex": "cat-cow",
@@ -356,29 +361,24 @@
       ],
       "items": [
         {
-          "ex": "leg-press",
-          "reps": "10–12",
+          "ex": "goblet-squat",
+          "reps": "8–12",
           "rest": 90
         },
         {
-          "ex": "sumo-squat",
-          "reps": "10–12",
+          "ex": "db-rdl",
+          "reps": "8–10",
           "rest": 90
         },
         {
-          "ex": "reverse-lunge",
-          "reps": "8 / leg",
-          "rest": 90
-        },
-        {
-          "ex": "leg-extension",
+          "ex": "glute-bridge",
           "reps": "12–15",
           "rest": 60
         },
         {
-          "ex": "lying-leg-curl",
-          "reps": "10–12",
-          "rest": 60
+          "ex": "dead-bug",
+          "reps": "6 / side",
+          "rest": 45
         }
       ],
       "cooldown": [
