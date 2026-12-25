@@ -1,5 +1,5 @@
 # Cloudflare Workers, static assets only. Build: `node build.mjs`. Deploy: `npx wrangler deploy`.
-name = "myg"
+name = "myg-bot"
 compatibility_date = "2026-11-01"
 
 [assets]
